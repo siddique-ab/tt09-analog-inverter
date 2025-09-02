@@ -1,0 +1,5 @@
+# Tell xschem where your PDK lives
+set ::env(PDK_ROOT) "$env(HOME)/pdk/share/pdk"
+
+# Load Sky130A xschem config (symbols, models, examples)
+source $::env(PDK_ROOT)/sky130A/libs.tech/xschem/xschemrc
